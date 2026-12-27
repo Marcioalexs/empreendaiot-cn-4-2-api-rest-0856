@@ -10,7 +10,7 @@ def test_health_aluno_0856():
         dados = response.get_json()
 
         assert dados["status"] == "ok"
-        assert dados["aluno_id"] == "aluno-0000"
+        assert dados["aluno_id"] == "aluno-0856"
 
 
 def test_put_invalido_0856():
@@ -22,3 +22,4 @@ def test_put_invalido_0856():
 
         assert response.status_code == 400
         assert response.get_json()["aluno_id"] == "aluno-0856"
+
